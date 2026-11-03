@@ -1,0 +1,7 @@
+.vercel
+.gitignore
+ACCIO-DEPLOYMENT.md
+SEO-CONTENT-MAP.csv
+_api-inspect*.ps1
+_probe*.ps1
+.env.local
