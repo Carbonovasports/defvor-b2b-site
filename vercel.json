@@ -1,0 +1,26 @@
+{
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/type-ii-safety-helmet.html",
+      "destination": "/product-type-ii-helmet.html",
+      "permanent": true
+    },
+    {
+      "source": "/carbon-fiber-cap-style-hard-hat.html",
+      "destination": "/product-carbon-cap-style.html",
+      "permanent": true
+    },
+    {
+      "source": "/carbon-fiber-full-brim-hard-hat.html",
+      "destination": "/product-carbon-full-brim.html",
+      "permanent": true
+    },
+    {
+      "source": "/product-custom-helmet-development.html",
+      "destination": "/product-custom-helmet.html",
+      "permanent": true
+    }
+  ]
+}
