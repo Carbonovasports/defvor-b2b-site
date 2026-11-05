@@ -1,0 +1,3 @@
+const menuBtn=document.querySelector('.menu-btn');const nav=document.querySelector('.nav-links');if(menuBtn&&nav){menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));}
+document.querySelectorAll('.faq-q').forEach(q=>q.addEventListener('click',()=>q.parentElement.classList.toggle('open')));
+document.querySelectorAll('form[data-demo]').forEach(form=>form.addEventListener('submit',e=>{e.preventDefault();const box=form.querySelector('.form-status');if(box){box.textContent='Thanks — your inquiry is ready to be connected to your CRM/email endpoint in ACCIO.';box.style.color='#ff8b2a';}}));
